@@ -1,0 +1,9 @@
+{
+  "name": "skills-demo-deterministic",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "lint": "echo \"(placeholder) no linter configured\"",
+    "test": "echo \"(placeholder) no tests configured\""
+  }
+}
